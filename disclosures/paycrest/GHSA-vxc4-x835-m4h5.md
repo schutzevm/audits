@@ -1,3 +1,29 @@
+<!-- site-meta
+{
+  "id": "paycrest-ghsa-vxc4-x835-m4h5",
+  "order": 2,
+  "kind": "disclosure",
+  "categories": ["evm"],
+  "target": "paycrest/contracts",
+  "title": "Permissionless settleIn() can pre-occupy deterministic createOrder() IDs (per-address DoS)",
+  "stack": ["EVM", "Solidity"],
+  "severity": "High",
+  "accent": "warm",
+  "date": "2026-11-18",
+  "advisoryLabel": "GHSA-vxc4-x835-m4h5",
+  "advisoryUrl": "https://github.com/paycrest/contracts/security/advisories/GHSA-vxc4-x835-m4h5",
+  "disclosureChannel": "GitHub Security Advisory",
+  "fixLabel": "e75a8e6",
+  "fixUrl": "https://github.com/paycrest/contracts/commit/e75a8e67926069ca3d51bc295c74f27f627946d2",
+  "commitHash": "e75a8e6",
+  "commitUrl": "https://github.com/paycrest/contracts/commit/e75a8e67926069ca3d51bc295c74f27f627946d2",
+  "targetFiles": [
+    "contracts/Gateway.sol"
+  ],
+  "summary": "Because Gateway.settleIn() was permissionless and wrote directly into the shared order mapping using an arbitrary _orderId, any caller could pre-occupy a target address's next deterministic createOrder() ID at zero net token cost."
+}
+-->
+
 # `paycrest/contracts` — `GHSA-vxc4-x835-m4h5`
 
 - **Severity:** High
