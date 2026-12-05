@@ -1,6 +1,6 @@
 # audits
 
-Public security disclosures and audit reports by [`schutzevm`](https://github.com/schutzevm).
+Public security disclosures and audit reports by [`schutzevm`](https://github.com/schutzevm). Browse and filter the full archive at [schutzevm.xyz](https://schutzevm.xyz).
 
 ## Disclosures
 
